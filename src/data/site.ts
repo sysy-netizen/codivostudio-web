@@ -4,7 +4,7 @@ export const site = {
   tagline: "데이터를 분석하고, 기술로 해결합니다.",
   taglineEn: "Data Intelligence. Practical Solutions.",
   description:
-    "자동차 데이터에 대한 전문적인 분석과 Python·AI 기반 개발 역량으로 복잡한 데이터와 반복 업무를 더 효율적으로 만듭니다.",
+    "데이터에 대한 전문적인 분석과 Python·AI 기반 개발 역량으로 복잡한 데이터와 반복 업무를 더 효율적으로 만듭니다.",
   // 브랜드 이름의 뜻: Code + Vivo(살아있는)
   brandMeaning: {
     short: "Codivo = Code + Vivo, 계속 살아 움직이며 개선되는 코드",

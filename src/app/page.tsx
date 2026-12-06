@@ -22,14 +22,14 @@ export default function HomePage() {
     <>
       <section className="border-b border-border">
         <div className="container-content py-20 text-center sm:py-28">
-          <p className="eyebrow">AUTOMOTIVE DATA · PYTHON · AI DEVELOPMENT</p>
+          <p className="eyebrow">DATA · PYTHON · AI DEVELOPMENT</p>
           <h1 className="mx-auto mt-5 max-w-3xl text-[36px] font-bold leading-[1.2] tracking-tight sm:text-5xl lg:text-[64px]">
             데이터를 분석하고,
             <br />
             기술로 해결합니다.
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base text-muted sm:text-lg">
-            자동차 데이터 분석부터 Python 기반 업무 자동화와 소프트웨어 개발까지. 실무의 문제를 이해하고, 실제로
+            데이터 분석부터 Python 기반 업무 자동화와 소프트웨어 개발까지. 실무의 문제를 이해하고, 실제로
             작동하는 솔루션을 만듭니다.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">

@@ -1,9 +1,9 @@
 export const expertise = [
   {
-    icon: "car",
-    title: "Automotive Data Intelligence",
+    icon: "database",
+    title: "Data Processing & Analysis",
     description:
-      "국내 시판 차량 모델·트림, 공장 출고 옵션 코드·설명, VIN, 제원, 원동기 형식을 분석하고 통계와 표준화로 연결합니다.",
+      "흩어진 데이터를 정제·검증·표준화하고, 통계와 품질 분석으로 업무에 쓸 수 있는 기준을 만듭니다.",
   },
   {
     icon: "code",
@@ -14,7 +14,7 @@ export const expertise = [
 ] as const;
 
 export const solutions = [
-  { icon: "chart", title: "차량 데이터 분석", description: "트림·옵션·사양 데이터를 비교하고 의미 있는 기준으로 정리합니다." },
+  { icon: "chart", title: "데이터 분석", description: "데이터를 비교·집계하고 의미 있는 기준으로 정리합니다." },
   { icon: "database", title: "데이터 처리 및 표준화", description: "흩어진 데이터를 정제·검증해 일관된 형식으로 만듭니다." },
   { icon: "workflow", title: "업무 자동화", description: "Excel·CSV 기반 반복 업무를 Python으로 자동화합니다." },
   { icon: "globe", title: "맞춤형 웹 도구", description: "업무에 맞는 웹 도구와 프로그램을 설계하고 개발합니다." },
@@ -28,7 +28,7 @@ export const approach = [
 ];
 
 export const contactScopes = [
-  "자동차 데이터 분석",
+  "데이터 분석",
   "Python · Excel 자동화",
   "데이터 처리 · API 연동",
   "맞춤형 프로그램",

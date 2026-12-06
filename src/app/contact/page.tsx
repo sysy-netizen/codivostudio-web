@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/metadata";
 
 export const metadata = buildMetadata({
   title: "프로젝트 문의 | CODIVO STUDIO",
-  description: "자동차 데이터 분석, 데이터 처리, Python 업무 자동화, 맞춤형 프로그램 개발 협업 문의.",
+  description: "데이터 분석, 데이터 처리, Python 업무 자동화, 맞춤형 프로그램 개발 협업 문의.",
   path: "/contact",
 });
 
@@ -18,7 +18,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="CONTACT"
         title="Have a project in mind?"
-        description="자동차 데이터 분석, 데이터 처리, Python 업무 자동화, 맞춤형 프로그램 및 웹 도구 개발 협업을 환영합니다."
+        description="데이터 분석, 데이터 처리, Python 업무 자동화, 맞춤형 프로그램 및 웹 도구 개발 협업을 환영합니다."
       />
       <section className="section">
         <div className="container-content grid gap-10 text-center lg:grid-cols-2">

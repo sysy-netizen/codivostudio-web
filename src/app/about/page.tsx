@@ -1,10 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Info } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { PageHeader } from "@/components/shared/page-header";
-import { automotiveExpertise, dataNotice, philosophy, profile } from "@/data/profile";
+import { philosophy, profile } from "@/data/profile";
 import { skillLevelLabels, skills, type SkillLevel } from "@/data/skills";
 import { buildMetadata } from "@/lib/metadata";
 import { site } from "@/data/site";
@@ -12,7 +11,7 @@ import { site } from "@/data/site";
 export const metadata = buildMetadata({
   title: "소개 | CODIVO STUDIO",
   description:
-    "자동차 데이터 분석과 Python 개발을 결합해 실무 문제를 해결하는 CODIVO STUDIO와 Kasey의 전문 영역을 소개합니다.",
+    "데이터 분석과 Python 개발을 결합해 실무 문제를 해결하는 CODIVO STUDIO와 Kasey의 전문 영역을 소개합니다.",
   path: "/about",
 });
 
@@ -71,25 +70,6 @@ export default function AboutPage() {
               ))}
             </ol>
           )}
-        </div>
-      </section>
-
-      <section className="section border-y border-border bg-surface" aria-labelledby="auto">
-        <div className="container-content text-center">
-          <p className="eyebrow">Automotive Data</p>
-          <h2 id="auto" className="h2 mt-2">자동차 데이터 전문 분야</h2>
-          <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {automotiveExpertise.map((item, i) => (
-              <li key={item} className="rounded-card border border-border bg-background p-5">
-                <span className="text-sm font-semibold text-accent">{String(i + 1).padStart(2, "0")}</span>
-                <p className="mt-2 font-medium">{item}</p>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-8 flex justify-center gap-2 text-left text-sm text-muted">
-            <Info size={16} className="mt-1 shrink-0" aria-hidden="true" />
-            {dataNotice}
-          </p>
         </div>
       </section>
 

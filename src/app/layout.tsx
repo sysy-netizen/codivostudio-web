@@ -30,7 +30,7 @@ const jsonLd = {
     {
       "@type": "Person",
       name: "Kasey",
-      jobTitle: "Automotive Data Analyst & Developer",
+      jobTitle: "Data Analyst & Developer",
       url: `${site.url}/about`,
       worksFor: { "@type": "Organization", name: site.name, url: site.url },
     },
