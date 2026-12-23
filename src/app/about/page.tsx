@@ -32,6 +32,14 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="container-content pt-6" aria-label="루센모빌리티 안내">
+        <div className="mx-auto max-w-4xl rounded-card border-l-4 border-accent bg-accent-soft p-5 sm:p-6">
+          <p className="text-[15px] leading-7 sm:text-base">
+            <strong className="font-semibold">루센모빌리티(Lucen Mobility)</strong> - 서비스 준비중인 회사
+          </p>
+        </div>
+      </section>
+
       <section className="section" aria-label="프로필과 작업 철학">
         <div className="container-content text-center">
           <div className="card mx-auto max-w-4xl p-8 sm:p-12">
